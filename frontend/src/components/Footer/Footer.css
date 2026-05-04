@@ -1,3 +1,4 @@
+/* Footer styles: global footer layout, link groups, and social icons */
 .footer{
     color:#d9d9d9;
     background-color: #323232;
@@ -45,4 +46,63 @@
     margin: 20px 0px;
     background-color: grey;
     border: none;
+}
+
+@media (max-width: 900px) {
+    .footer {
+        padding: 20px 5vw;
+    }
+
+    .footer-content {
+        grid-template-columns: 1.3fr 1fr;
+        gap: 40px;
+    }
+}
+
+@media (max-width: 650px) {
+    .footer {
+        padding: 20px 4vw;
+        margin-top: 60px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-content-left,
+    .footer-content-middle,
+    .footer-content-right {
+        align-items: flex-start;
+    }
+
+    .footer-social-icons img {
+        width: 34px;
+        margin-right: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer {
+        padding: 18px 3vw;
+    }
+
+    .footer-content {
+        gap: 24px;
+    }
+
+    .footer-content-left p {
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+
+    .footer-content-center ul,
+    .footer-content-right ul {
+        padding-left: 0;
+    }
+
+    .footer-content-center li,
+    .footer-content-right li {
+        font-size: 0.95rem;
+    }
 }

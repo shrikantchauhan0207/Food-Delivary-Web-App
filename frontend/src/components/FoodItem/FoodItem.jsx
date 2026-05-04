@@ -1,3 +1,4 @@
+// FoodItem component: renders a single food card with add/remove cart controls
 import React, { useContext, useState } from 'react'
 import './FoodItem.css'
 import { assets } from '../../assets/assets'

@@ -1,3 +1,4 @@
+// Header component: hero section with title, description, and CTA button
 import React from 'react'
 import './Header.css'
 function Header() {

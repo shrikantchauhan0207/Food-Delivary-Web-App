@@ -1,3 +1,4 @@
+// Footer component: displays company links, contact details, and social icons
 import React from 'react'
 import './Footer.css'
 import { assets } from '../../assets/assets'

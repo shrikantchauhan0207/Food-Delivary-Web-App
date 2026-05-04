@@ -1,3 +1,4 @@
+/* Header styles: hero section background and content positioning */
 .header{
     height: 34vw;
     margin: 30px auto;
@@ -41,3 +42,76 @@
     border-radius: 50px;
 
 }
+
+@media (max-width: 1050px) {
+    /* .header {
+        height: 45vw;
+        
+    } */
+
+    .header-content {
+        max-width: 45%;
+        
+    }
+
+    /* .header-content p {
+        font-size: 0.95rem;
+    }
+
+    .header-content button {
+        padding: 0.9rem 2rem;
+        font-size: 0.95rem;
+    } */
+}
+
+@media (max-width: 750px) {
+    .header {
+        height: 38vw;
+    }
+
+    .header-content {
+        max-width: 65%;
+        /* left: 5vw;
+        bottom: 6%; */
+    }
+
+    .header-content h2 {
+        font-size: 6vw;
+    }
+
+    .header-content p {
+        display:  none;
+
+    }
+
+    .header-content button {
+        padding: 2vw, 4vw;
+
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        height: 70vw;
+    }
+
+    .header-content {
+        max-width: 95%;
+        left: 4vw;
+        bottom: 6%;
+    }
+
+    .header-content h2 {
+        font-size: 7vw;
+    }
+
+    .header-content p {
+        font-size: 0.85rem;
+    }
+
+    .header-content button {
+        width: fit-content;
+        padding: 0.7rem 1.4rem;
+    }
+}
+
